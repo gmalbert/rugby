@@ -286,6 +286,11 @@ id,league_id,home_team_id,away_team_id,kickoff_utc,home_score,away_score,home_tr
 604440,urc,urc-25917,urc-25918,2026-12-19T15:35Z,0,0,0,0,scheduled,Stade Marcel Michelin,0,604440,WWLWL,WLWWW
 604441,urc,urc-119318,urc-25916,2026-12-19T15:35Z,0,0,0,0,scheduled,Stade Marcel-Deflandre,0,604441,LWWLL,LLLLW
 604444,urc,urc-99855,urc-289337,2026-12-19T15:35Z,0,0,0,0,scheduled,Paris La Defense Arena,0,604444,LWWLL,WTWLW
-604443,urc,urc-25921,urc-25922,2026-12-19T20:00Z,0,0,0,0,scheduled,Stade de France,0,604443,LTLWL,WLWLW
-604258,champions_cup,champions_cup-25952,champions_cup-270567,2026-12-11T20:00Z,0,0,0,0,scheduled,Scotstoun Stadium,0,604258,TWWWW,WLWWL
-604259,champions_cup,champions_cup-25921,champions_cup-25907,2026-12-11T20:00Z,0,0,0,0,scheduled,Stade Jean Bouin,0,604259,LTLWL,LLWWL
+604443,urc,urc-25921,urc-25922,2026-12-19T20:00Z,0,0,0,0,scheduled,Stade de France,0,604443,LLTLW,WLWLW
+604260,champions_cup,champions_cup-25958,champions_cup-25922,2026-12-12T13:20Z,7,28,0,0,final,Ellis Park,0,604260,WLLLL,WLWLW
+604261,champions_cup,champions_cup-25903,champions_cup-25917,2026-12-12T15:15Z,28,14,0,0,final,Mattioli Woods Welford Road Stadium,0,604261,WLLWW,WWLWL
+604262,champions_cup,champions_cup-25918,champions_cup-25953,2026-12-12T15:15Z,26,29,0,0,final,Septeo Stadium,0,604262,WLWWW,LWWWW
+604263,champions_cup,champions_cup-25924,champions_cup-25908,2026-12-12T17:30Z,0,7,0,0,scheduled,Laya Arena,0,604263,WWWWW,TWWLL
+604264,champions_cup,champions_cup-25909,champions_cup-119318,2026-12-12T17:30Z,0,12,0,0,scheduled,StoneX Stadium,0,604264,WWWWW,LWWLL
+604265,champions_cup,champions_cup-25899,champions_cup-25925,2026-12-12T20:00Z,0,0,0,0,scheduled,Ashton Gate,0,604265,WLLLW,WLLWT
+604266,champions_cup,champions_cup-25965,champions_cup-25898,2026-12-12T20:00Z,0,0,0,0,scheduled,Cardiff Arms Park,0,604266,LWLLL,LWLWW
