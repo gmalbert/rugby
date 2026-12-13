@@ -255,6 +255,8 @@ id,league_id,home_team_id,away_team_id,kickoff_utc,home_score,away_score,home_tr
 604435,urc,urc-270567,urc-25921,2026-12-05T20:00Z,45,9,0,0,final,Stade du Hameau,0,604435.0,WLWWL,LTLWL
 604643,premiership,premiership-25908,premiership-116227,2026-12-06T15:00Z,31,31,0,0,final,CorpAcq Stadium,0,604643.0,TWWLL,TWLLL
 604436,urc,urc-25986,urc-143737,2026-12-06T20:05Z,20,6,0,0,final,Stade Mayol,0,604436.0,WLWWW,LWLWW
+604258,champions_cup,champions_cup-25952,champions_cup-270567,2026-12-11T20:00Z,0,0,0,0,scheduled,Scotstoun Stadium,0,604258.0,TWWWW,WLWWL
+604259,champions_cup,champions_cup-25921,champions_cup-25907,2026-12-11T20:00Z,0,0,0,0,scheduled,Stade Jean Bouin,0,604259.0,LTLWL,LLWWL
 602514,six_nations,six_nations-3,six_nations-2,2026-03-14T14:10Z,43,21,0,0,final,Aviva Stadium,0,602514.0,WWWWL,LWWLW
 602515,six_nations,six_nations-4,six_nations-20,2026-03-14T16:40Z,31,17,0,0,final,Principality Stadium,0,602515.0,WLWWL,WLLLL
 602516,six_nations,six_nations-9,six_nations-1,2026-03-14T20:10Z,48,46,0,0,final,Stade de France,0,602516.0,WWWWW,LWWWW
@@ -269,28 +271,29 @@ id,league_id,home_team_id,away_team_id,kickoff_utc,home_score,away_score,home_tr
 604440,urc,urc-25917,urc-25918,2026-12-19T15:35Z,0,0,0,0,scheduled,Stade Marcel Michelin,0,604440.0,WWLWL,WLWWW
 604441,urc,urc-119318,urc-25916,2026-12-19T15:35Z,0,0,0,0,scheduled,Stade Marcel-Deflandre,0,604441.0,LWWLL,LLLLW
 604444,urc,urc-99855,urc-289337,2026-12-19T15:35Z,0,0,0,0,scheduled,Paris La Defense Arena,0,604444.0,LWWLL,WTWLW
-604443,urc,urc-25921,urc-25922,2026-12-19T20:00Z,0,0,0,0,scheduled,Stade de France,0,604443.0,LTLWL,WLWLW
-604258,champions_cup,champions_cup-25952,champions_cup-270567,2026-12-11T20:00Z,0,0,0,0,scheduled,Scotstoun Stadium,0,604258.0,TWWWW,WLWWL
-604259,champions_cup,champions_cup-25921,champions_cup-25907,2026-12-11T20:00Z,0,0,0,0,scheduled,Stade Jean Bouin,0,604259.0,LTLWL,LLWWL
+604443,urc,urc-25921,urc-25922,2026-12-19T20:00Z,0,0,0,0,scheduled,Stade de France,0,604443.0,LLTLW,WLWLW
+604260,champions_cup,champions_cup-25958,champions_cup-25922,2026-12-12T13:20Z,7,28,0,0,final,Ellis Park,0,604260.0,WLLLL,WLWLW
+604261,champions_cup,champions_cup-25903,champions_cup-25917,2026-12-12T15:15Z,28,14,0,0,final,Mattioli Woods Welford Road Stadium,0,604261.0,WLLWW,WWLWL
+604262,champions_cup,champions_cup-25918,champions_cup-25953,2026-12-12T15:15Z,26,29,0,0,final,Septeo Stadium,0,604262.0,WLWWW,LWWWW
+604263,champions_cup,champions_cup-25924,champions_cup-25908,2026-12-12T17:30Z,0,7,0,0,scheduled,Laya Arena,0,604263.0,WWWWW,TWWLL
+604264,champions_cup,champions_cup-25909,champions_cup-119318,2026-12-12T17:30Z,0,12,0,0,scheduled,StoneX Stadium,0,604264.0,WWWWW,LWWLL
+604265,champions_cup,champions_cup-25899,champions_cup-25925,2026-12-12T20:00Z,0,0,0,0,scheduled,Ashton Gate,0,604265.0,WLLLW,WLLWT
+604266,champions_cup,champions_cup-25965,champions_cup-25898,2026-12-12T20:00Z,0,0,0,0,scheduled,Cardiff Arms Park,0,604266.0,LWLLL,LWLWW
 602514,six_nations,six_nations-3,six_nations-2,2026-03-14T14:10Z,43,21,0,0,final,Aviva Stadium,0,602514,WWWWL,LWWLW
 602515,six_nations,six_nations-4,six_nations-20,2026-03-14T16:40Z,31,17,0,0,final,Principality Stadium,0,602515,WLWWL,WLLLL
 602516,six_nations,six_nations-9,six_nations-1,2026-03-14T20:10Z,48,46,0,0,final,Stade de France,0,602516,WWWWW,LWWWW
-604644,premiership,premiership-25906,premiership-25898,2026-12-18T19:45Z,0,0,0,0,scheduled,Kingston Park,0,604644,LWLLL,LWLWW
-604080,top14,top14-25926,top14-25968,2026-12-18T19:45Z,0,0,0,0,scheduled,Affidea Stadium,0,604080,WLLWT,LLWWW
-604081,top14,top14-25925,top14-25966,2026-12-18T19:45Z,0,0,0,0,scheduled,Virgin Media Park,0,604081,WLLWT,LLLWW
+604644,premiership,premiership-25906,premiership-25898,2026-12-18T19:45Z,0,0,0,0,scheduled,Kingston Park,0,604644,WLWLL,WLWLW
+604080,top14,top14-25926,top14-25968,2026-12-18T19:45Z,0,0,0,0,scheduled,Affidea Stadium,0,604080,WWLLW,WLLWW
+604081,top14,top14-25925,top14-25966,2026-12-18T19:45Z,0,0,0,0,scheduled,Virgin Media Park,0,604081,WWLLW,LLLLW
 604758,super_rugby,super_rugby-25936,super_rugby-182,2027-02-12T06:35Z,0,0,0,0,scheduled,One NZ Stadium,0,604758,LWWWW,LWWLL
 604759,super_rugby,super_rugby-25889,super_rugby-227,2027-02-12T08:45Z,0,0,0,0,scheduled,GIO Stadium,0,604759,LLWWL,LLWLL
 604760,super_rugby,super_rugby-289338,super_rugby-25938,2027-02-13T03:35Z,0,0,0,0,scheduled,Four R Stadium,0,604760,LLLWL,LLWLW
-604442,urc,urc-143736,urc-25986,2026-12-19T13:30Z,0,0,0,0,scheduled,Matmut Stadium de Gerland,0,604442,WWLWW,WLWWW
-604438,urc,urc-25912,urc-25920,2026-12-19T15:35Z,0,0,0,0,scheduled,Stade Jean Dauger,0,604438,LWLLL,LLLLL
-604440,urc,urc-25917,urc-25918,2026-12-19T15:35Z,0,0,0,0,scheduled,Stade Marcel Michelin,0,604440,WWLWL,WLWWW
-604441,urc,urc-119318,urc-25916,2026-12-19T15:35Z,0,0,0,0,scheduled,Stade Marcel-Deflandre,0,604441,LWWLL,LLLLW
+604442,urc,urc-143736,urc-25986,2026-12-19T13:30Z,0,0,0,0,scheduled,Matmut Stadium de Gerland,0,604442,LWWLW,WWLWW
+604438,urc,urc-25912,urc-25920,2026-12-19T15:35Z,0,0,0,0,scheduled,Stade Jean Dauger,0,604438,LLWLL,LLLLL
+604440,urc,urc-25917,urc-25918,2026-12-19T15:35Z,0,0,0,0,scheduled,Stade Marcel Michelin,0,604440,LWWLW,LWLWW
+604441,urc,urc-119318,urc-25916,2026-12-19T15:35Z,0,0,0,0,scheduled,Stade Marcel-Deflandre,0,604441,WLWWL,LLLLL
 604444,urc,urc-99855,urc-289337,2026-12-19T15:35Z,0,0,0,0,scheduled,Paris La Defense Arena,0,604444,LWWLL,WTWLW
-604443,urc,urc-25921,urc-25922,2026-12-19T20:00Z,0,0,0,0,scheduled,Stade de France,0,604443,LLTLW,WLWLW
-604260,champions_cup,champions_cup-25958,champions_cup-25922,2026-12-12T13:20Z,7,28,0,0,final,Ellis Park,0,604260,WLLLL,WLWLW
-604261,champions_cup,champions_cup-25903,champions_cup-25917,2026-12-12T15:15Z,28,14,0,0,final,Mattioli Woods Welford Road Stadium,0,604261,WLLWW,WWLWL
-604262,champions_cup,champions_cup-25918,champions_cup-25953,2026-12-12T15:15Z,26,29,0,0,final,Septeo Stadium,0,604262,WLWWW,LWWWW
-604263,champions_cup,champions_cup-25924,champions_cup-25908,2026-12-12T17:30Z,0,7,0,0,scheduled,Laya Arena,0,604263,WWWWW,TWWLL
-604264,champions_cup,champions_cup-25909,champions_cup-119318,2026-12-12T17:30Z,0,12,0,0,scheduled,StoneX Stadium,0,604264,WWWWW,LWWLL
-604265,champions_cup,champions_cup-25899,champions_cup-25925,2026-12-12T20:00Z,0,0,0,0,scheduled,Ashton Gate,0,604265,WLLLW,WLLWT
-604266,champions_cup,champions_cup-25965,champions_cup-25898,2026-12-12T20:00Z,0,0,0,0,scheduled,Cardiff Arms Park,0,604266,LWLLL,LWLWW
+604443,urc,urc-25921,urc-25922,2026-12-19T20:00Z,0,0,0,0,scheduled,Stade de France,0,604443,LLTLW,WWLWL
+604267,champions_cup,champions_cup-116227,champions_cup-25923,2026-12-13T13:00Z,19,28,0,0,final,Sandy Park,0,604267,TWLLL,WLWWL
+604268,champions_cup,champions_cup-143737,champions_cup-25962,2026-12-13T15:15Z,31,17,0,0,scheduled,Stade Chaban-Delmas,0,604268,LWLWW,LWWWW
+604269,champions_cup,champions_cup-99855,champions_cup-25900,2026-12-13T17:30Z,0,0,0,0,scheduled,Paris La Defense Arena,0,604269,LWWLL,WLWLW
