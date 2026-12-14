@@ -65,7 +65,10 @@ def export():
     # Keep the exact Python Dixon-Coles fit available to interactive browser simulations.
     from models import dixon_coles as dc
     final = matches[matches.status == 'final']
-    model = previous.get('dc_model') if previous.get('model_input_hash') == model_input_hash else dc.fit(final) if len(final) >= 15 else None
+    model = previous.get('dc_model') if previous.get('model_input_hash') == model_input_hash else None
+    # A missing model is not a successful cached fit; retry it on the next export.
+    if model is None and len(final) >= 15:
+        model = dc.fit(final)
     data['dc_model'] = model
     from utils.venues import VENUE_COORDS
     data['venues'] = VENUE_COORDS
