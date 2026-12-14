@@ -9,10 +9,15 @@ Note: rugby scoring comes in 3s, 5s, and 7s so Poisson is an approximation.
 The model is nevertheless predictive and widely used in sports analytics.
 """
 
+import logging
+
 import numpy as np
 import pandas as pd
 from scipy.optimize import minimize
 from scipy.stats import poisson
+
+
+logger = logging.getLogger(__name__)
 
 
 # ── Dixon-Coles low-score correction ──────────────────────────────────────
@@ -42,7 +47,7 @@ def fit(matches: pd.DataFrame) -> dict | None:
         "home_adv": float,
         "rho":      float,
       }
-    or None if there is insufficient data.
+    or None if there is insufficient data or optimization fails.
     """
     df = matches[matches["status"] == "final"].dropna(
         subset=["home_score", "away_score"]
@@ -55,27 +60,29 @@ def fit(matches: pd.DataFrame) -> dict | None:
     n     = len(teams)
     idx   = {t: i for i, t in enumerate(teams)}
 
+    home = df["home_team_id"].map(idx).to_numpy()
+    away = df["away_team_id"].map(idx).to_numpy()
+    sh = df["home_score"].to_numpy(dtype=int)
+    sa = df["away_score"].to_numpy(dtype=int)
+    low_scores = [(sh == h) & (sa == a) for h, a in ((0, 0), (0, 1), (1, 0), (1, 1))]
+
     def neg_ll(params: np.ndarray) -> float:
-        home_adv = params[0]
-        rho      = params[1]
-        attacks  = params[2:2 + n]
+        home_adv, rho = params[:2]
+        attacks = params[2:2 + n]
         defences = params[2 + n:]
-        total = 0.0
-        for _, row in df.iterrows():
-            h  = idx[row["home_team_id"]]
-            a  = idx[row["away_team_id"]]
-            mu_h = np.exp(attacks[h] - defences[a] + home_adv)
-            mu_a = np.exp(attacks[a] - defences[h])
-            sh   = int(row["home_score"])
-            sa   = int(row["away_score"])
-            t    = _tau(sh, sa, mu_h, mu_a, rho)
-            ll   = (
-                np.log(max(t, 1e-10))
-                + poisson.logpmf(sh, max(mu_h, 1e-6))
-                + poisson.logpmf(sa, max(mu_a, 1e-6))
-            )
-            total += ll
-        return -total
+        mu_h = np.exp(attacks[home] - defences[away] + home_adv)
+        mu_a = np.exp(attacks[away] - defences[home])
+        tau = np.select(
+            low_scores,
+            [1 - mu_h * mu_a * rho, 1 + mu_h * rho, 1 + mu_a * rho, 1 - rho],
+            default=1.0,
+        )
+        log_likelihood = (
+            np.log(np.maximum(tau, 1e-10))
+            + poisson.logpmf(sh, np.maximum(mu_h, 1e-6))
+            + poisson.logpmf(sa, np.maximum(mu_a, 1e-6))
+        )
+        return -sum(log_likelihood)
 
     x0  = np.zeros(2 + 2 * n)
     x0[0] = 0.15   # home_adv
@@ -83,10 +90,15 @@ def fit(matches: pd.DataFrame) -> dict | None:
 
     res = minimize(
         neg_ll, x0, method="L-BFGS-B",
-        options={"maxiter": 300, "ftol": 1e-7},
+        options={"maxiter": 300, "maxfun": 30000, "ftol": 1e-7},
     )
 
-    if not res.success:
+    if not res.success or not np.isfinite(res.fun) or not np.isfinite(res.x).all():
+        logger.warning(
+            "Dixon-Coles fit failed for %d matches/%d teams: status=%s, "
+            "iterations=%s, evaluations=%s (%s)",
+            len(df), n, res.status, res.nit, res.nfev, res.message,
+        )
         return None
 
     p = res.x
