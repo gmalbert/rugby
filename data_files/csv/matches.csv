@@ -286,9 +286,9 @@ id,league_id,home_team_id,away_team_id,kickoff_utc,home_score,away_score,home_tr
 602514,six_nations,six_nations-3,six_nations-2,2026-03-14T14:10Z,43,21,0,0,final,Aviva Stadium,0,602514,WWWWL,LWWLW
 602515,six_nations,six_nations-4,six_nations-20,2026-03-14T16:40Z,31,17,0,0,final,Principality Stadium,0,602515,WLWWL,WLLLL
 602516,six_nations,six_nations-9,six_nations-1,2026-03-14T20:10Z,48,46,0,0,final,Stade de France,0,602516,WWWWW,LWWWW
-604644,premiership,premiership-25906,premiership-25898,2026-12-18T19:45Z,0,0,0,0,scheduled,Kingston Park,0,604644,WLWLL,WLWLW
-604080,top14,top14-25926,top14-25968,2026-12-18T19:45Z,0,0,0,0,scheduled,Affidea Stadium,0,604080,WWLLW,WLLWW
-604081,top14,top14-25925,top14-25966,2026-12-18T19:45Z,0,0,0,0,scheduled,Virgin Media Park,0,604081,WWLLW,LLLLW
+604644,premiership,premiership-25906,premiership-25898,2026-12-18T19:45Z,17,77,0,0,final,Kingston Park,0,604644,LWLWL,WWLWL
+604080,top14,top14-25926,top14-25968,2026-12-18T19:45Z,50,14,0,0,final,Affidea Stadium,0,604080,WWWLL,LWLLW
+604081,top14,top14-25925,top14-25966,2026-12-18T19:45Z,10,0,0,0,final,Virgin Media Park,0,604081,WWWLL,LLLLL
 604758,super_rugby,super_rugby-25936,super_rugby-182,2027-02-12T06:35Z,0,0,0,0,scheduled,One NZ Stadium,0,604758,LWWWW,LWWLL
 604759,super_rugby,super_rugby-25889,super_rugby-227,2027-02-12T08:45Z,0,0,0,0,scheduled,GIO Stadium,0,604759,LLWWL,LLWLL
 604760,super_rugby,super_rugby-289338,super_rugby-25938,2027-02-13T03:35Z,0,0,0,0,scheduled,Four R Stadium,0,604760,LLLWL,LLWLW
