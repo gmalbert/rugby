@@ -308,10 +308,10 @@ id,league_id,home_team_id,away_team_id,kickoff_utc,home_score,away_score,home_tr
 602514,six_nations,six_nations-3,six_nations-2,2026-03-14T14:10Z,43,21,0,0,final,Aviva Stadium,0,602514,WWWWL,LWWLW
 602515,six_nations,six_nations-4,six_nations-20,2026-03-14T16:40Z,31,17,0,0,final,Principality Stadium,0,602515,WLWWL,WLLLL
 602516,six_nations,six_nations-9,six_nations-1,2026-03-14T20:10Z,48,46,0,0,final,Stade de France,0,602516,WWWWW,LWWWW
-604649,premiership,premiership-25899,premiership-25906,2026-12-26T15:05Z,0,0,0,0,scheduled,Ashton Gate,0,604649,WLWLL,LWLWL
-604651,premiership,premiership-25908,premiership-25900,2026-12-26T17:30Z,0,0,0,0,scheduled,CorpAcq Stadium,0,604651,WWTWW,LLWLW
-604088,top14,top14-25967,top14-25965,2026-12-26T15:00Z,0,0,0,0,scheduled,Rodney Parade,0,604088,LWLWL,WLLWL
-604089,top14,top14-25968,top14-25966,2026-12-26T17:30Z,0,0,0,0,scheduled,St Helen's Rugby and Cricket Ground,0,604089,LWLLW,LLLLL
+604649,premiership,premiership-25899,premiership-25906,2026-12-26T15:05Z,36,14,0,0,final,Ashton Gate,0,604649,WWLWL,LLWLW
+604651,premiership,premiership-25908,premiership-25900,2026-12-26T17:30Z,26,29,0,0,final,CorpAcq Stadium,0,604651,LWWTW,WLLWL
+604088,top14,top14-25967,top14-25965,2026-12-26T15:00Z,22,19,0,0,final,Rodney Parade,0,604088,WLWLW,LWLLW
+604089,top14,top14-25968,top14-25966,2026-12-26T17:30Z,45,20,0,0,final,St Helen's Rugby and Cricket Ground,0,604089,WLWLL,LLLLL
 604758,super_rugby,super_rugby-25936,super_rugby-182,2027-02-12T06:35Z,0,0,0,0,scheduled,One NZ Stadium,0,604758,LWWWW,LWWLL
 604759,super_rugby,super_rugby-25889,super_rugby-227,2027-02-12T08:45Z,0,0,0,0,scheduled,GIO Stadium,0,604759,LLWWL,LLWLL
 604760,super_rugby,super_rugby-289338,super_rugby-25938,2027-02-13T03:35Z,0,0,0,0,scheduled,Four R Stadium,0,604760,LLLWL,LLWLW
