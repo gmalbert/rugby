@@ -1,10 +1,10 @@
 {
   "meta": {
     "sport": "Rugby",
-    "generated_at": "2026-12-27T09:47:54.800377+00:00",
+    "generated_at": "2026-12-28T10:49:20.171925+00:00",
     "model_version": "1.0.0",
     "season": "2026",
-    "notes": "No Rugby value edges for 2026-12-27"
+    "notes": "No scheduled rugby matches for 2026-12-28"
   },
   "bets": []
 }
