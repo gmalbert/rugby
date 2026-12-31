@@ -304,10 +304,11 @@ id,league_id,home_team_id,away_team_id,kickoff_utc,home_score,away_score,home_tr
 604448,urc,urc-25918,urc-25912,2026-12-27T15:00Z,27,13,0,0,final,Septeo Stadium,0,604448.0,WLLWL,LWLLW
 604450,urc,urc-99855,urc-25921,2026-12-27T17:05Z,37,39,0,0,final,Paris La Defense Arena,0,604450.0,LWWLW,WWLLT
 604451,urc,urc-25922,urc-25986,2026-12-27T20:05Z,31,6,0,0,final,Stadium de Toulouse,0,604451.0,WLWWL,LLWWL
+604653,premiership,premiership-25901,premiership-25907,2026-12-28T17:00Z,35,40,0,0,final,Allianz Stadium,0,604653.0,LLLLL,WTWLL
 602514,six_nations,six_nations-3,six_nations-2,2026-03-14T14:10Z,43,21,0,0,final,Aviva Stadium,0,602514.0,WWWWL,LWWLW
 602515,six_nations,six_nations-4,six_nations-20,2026-03-14T16:40Z,31,17,0,0,final,Principality Stadium,0,602515.0,WLWWL,WLLLL
 602516,six_nations,six_nations-9,six_nations-1,2026-03-14T20:10Z,48,46,0,0,final,Stade de France,0,602516.0,WWWWW,LWWWW
-604653,premiership,premiership-25901,premiership-25907,2026-12-28T17:00Z,35,40,0,0,final,Allianz Stadium,0,604653.0,LLLLL,WTWLL
+604654,premiership,premiership-25900,premiership-25899,2027-01-01T19:45Z,0,0,0,0,scheduled,Kingsholm,0,604654.0,WLLWL,WWLWL
 604094,top14,top14-25961,top14-25958,2027-01-02T15:00Z,0,0,0,0,scheduled,Hollywoodbets Kings Park,0,604094.0,LWWWW,LLWLL
 604095,top14,top14-167124,top14-25952,2027-01-02T15:00Z,0,0,0,0,scheduled,Stadio Sergio Lanfranchi,0,604095.0,LLLLL,WLWTW
 604096,top14,top14-25966,top14-25967,2027-01-02T15:00Z,0,0,0,0,scheduled,Parc y Scarlets,0,604096.0,LLLLL,WLWLW
